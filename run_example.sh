@@ -1,0 +1,1 @@
+uv run python -m -u olmocr.pipeline ./localworkspace --markdown --pdfs test/data/olmocr-sample.pdf > log.log 2>&1
